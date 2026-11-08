@@ -1,3 +1,7 @@
-""" templates (managed files) for namespace root projects. """
+"""
+templates for namespace root projects
+=====================================
+"""
 
-__version__ = '0.3.34'
+
+__version__ = '0.3.35'

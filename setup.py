@@ -1,5 +1,5 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.108
-""" setup of aedev namespace package portion namespace_root_tpls: templates (managed files) for namespace root projects.. """
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.109
+""" setup of aedev namespace package portion namespace_root_tpls: templates for namespace root projects. """
 import pathlib
 import sys
 from typing import Any
@@ -21,7 +21,7 @@ setup_kwargs: dict[str, Any] = {
         'Topic :: Software Development :: Libraries :: Python Modules',
         'Typing :: Typed',
     ],
-    'description': 'aedev namespace package portion namespace_root_tpls: templates (managed files) for namespace root projects.',
+    'description': 'aedev namespace package portion namespace_root_tpls: templates for namespace root projects',
     'extras_require': {
         'dev': [
             'aedev_project_tpls',
@@ -63,9 +63,9 @@ setup_kwargs: dict[str, Any] = {
             'templates/fSt-dev_requirements.txt',
             'templates/fSt-PutMar-README.md',
             'templates/MovPkg-templates/PutMar-_z_SkpTyp-namespace-root_fSt-PutMar-README.md',
-            'templates/SkpPor-docs/features_and_examples.rst',
             'templates/SkpPor-docs/fSt-PutMar-index.rst',
             'templates/SkpPor-docs/fSt-PutMar-register-new-namespace-portion.rst',
+            'templates/SkpPor-docs/features_and_examples.rst',
         ],
     },
     'packages': [
@@ -82,7 +82,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_namespace_root_tpls',
-    'version': '0.3.34',
+    'version': '0.3.35',
     'zip_safe': False,
 }
 
