@@ -25,7 +25,7 @@ of each portion. each section documents the constants, functions and classes of 
 
 .. autosummary::
     :toctree: _autosummary
-    :nosignatures:
+    :signatures: none
 
     {portions_import_names}
 

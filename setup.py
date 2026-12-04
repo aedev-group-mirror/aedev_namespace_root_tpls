@@ -1,5 +1,5 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.109
-""" setup of aedev namespace package portion namespace_root_tpls: templates for namespace root projects. """
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.4.109
+""" setup of aedev namespace /home/andi/src/aedev_namespace_root_tpls portion namespace_root_tpls: . """
 import pathlib
 import sys
 from typing import Any
@@ -12,7 +12,7 @@ setup_kwargs: dict[str, Any] = {
     'author': 'AndiEcker',
     'author_email': 'aecker2@gmail.com',
     'classifiers': [
-        'Development Status :: 3 - Alpha',
+        'Development Status :: 4 - Beta',
         'Natural Language :: English',
         'Operating System :: OS Independent',
         'Programming Language :: Python',
@@ -21,19 +21,19 @@ setup_kwargs: dict[str, Any] = {
         'Topic :: Software Development :: Libraries :: Python Modules',
         'Typing :: Typed',
     ],
-    'description': 'aedev namespace package portion namespace_root_tpls: templates for namespace root projects',
+    'description': 'aedev namespace /home/andi/src/aedev_namespace_root_tpls portion namespace_root_tpls: ',
     'extras_require': {
         'dev': [
-            'aedev_project_tpls',
             'aedev_aedev',
+            'aedev_project_tpls',
             'anybadge',
             'flake8',
             'mypy',
             'pylint',
             'pytest',
             'pytest-cov',
-            'typing',
             'types-setuptools',
+            'typing',
         ],
         'docs': [],
         'tests': [
@@ -63,9 +63,9 @@ setup_kwargs: dict[str, Any] = {
             'templates/fSt-dev_requirements.txt',
             'templates/fSt-PutMar-README.md',
             'templates/MovPkg-templates/PutMar-_z_SkpTyp-namespace-root_fSt-PutMar-README.md',
-            'templates/SkpPor-docs/fSt-PutMar-index.rst',
             'templates/SkpPor-docs/fSt-PutMar-register-new-namespace-portion.rst',
             'templates/SkpPor-docs/features_and_examples.rst',
+            'templates/SkpPor-docs/fSt-PutMar-index.rst',
         ],
     },
     'packages': [
@@ -82,7 +82,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_namespace_root_tpls',
-    'version': '0.3.35',
+    'version': '0.4.35',
     'zip_safe': False,
 }
 
